@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "id": "20261128T141842Z",
-      "started_at": "2026-11-28T14:18:42+00:00",
-      "passed": true,
-      "duration_ms": 3336,
-      "detail": null,
-      "run_url": "https://github.com/jigar48/checkout-canary/actions/runs/46153906951",
-      "screenshot": null
-    },
-    {
       "id": "20261128T215458Z",
       "started_at": "2026-11-28T21:54:58+00:00",
       "passed": true,
@@ -808,6 +799,15 @@
       "duration_ms": 1391,
       "detail": null,
       "run_url": "https://github.com/jigar48/checkout-canary/actions/runs/52582016513",
+      "screenshot": null
+    },
+    {
+      "id": "20261229T234524Z",
+      "started_at": "2026-12-29T23:45:24+00:00",
+      "passed": true,
+      "duration_ms": 1126,
+      "detail": null,
+      "run_url": "https://github.com/jigar48/checkout-canary/actions/runs/52639404786",
       "screenshot": null
     }
   ]
